@@ -1,12 +1,16 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Saint X AI Avatar — Chozen X</title>
-<style>body{margin:0;background:#070b1d;color:#fff;font-family:Arial;text-align:center}h1{color:#d4af37}.avatar{width:min(88vw,520px);border-radius:28px;box-shadow:0 0 60px #7b2cff;margin:20px}.bubble{background:#121a3a;border:1px solid #d4af37;border-radius:20px;padding:18px;margin:16px auto;max-width:760px;font-size:22px}button{background:#d4af37;border:0;padding:14px 22px;border-radius:999px;font-weight:bold;margin:6px;cursor:pointer}</style></head>
+<title>Saint X AI Avatar — Chozen X Utopia 777</title>
+<style>body{margin:0;background:radial-gradient(circle at top,#2a145e,#070b1d 65%);color:#fff;font-family:Arial;text-align:center}h1{color:#d4af37;letter-spacing:2px}.avatar{width:min(88vw,520px);border-radius:28px;box-shadow:0 0 70px #7b2cff;margin:18px;animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px)}}.bubble{background:#121a3a;border:1px solid #d4af37;border-radius:20px;padding:18px;margin:16px auto;max-width:800px;font-size:22px;line-height:1.45}button,a.btn{background:#d4af37;color:#111;border:0;padding:13px 20px;border-radius:999px;font-weight:bold;margin:6px;cursor:pointer;text-decoration:none;display:inline-block}input{padding:14px;border-radius:999px;border:1px solid #d4af37;width:min(80vw,560px);font-size:18px}</style></head>
 <body><h1>SAINT X AI AVATAR</h1><p>Chozen X • Rotel • Utopia 777</p>
 <img class="avatar" src="avatar.jpg" alt="Saint X masked avatar">
-<div class="bubble" id="out">Welcome to Utopia 777. Ask me about Rotel, Flagship 555, IMAID, Jarvis, $CHX or $ZENX.</div>
-<button onclick="say('Flagship 555 is the Al Barsha Rotel flagship concept. Seller asking, unverified, not owned yet.')">Flagship 555</button>
-<button onclick="say('IMAID robots and Jarvis run the Rotel experience: concierge, wellness, security and events.')">IMAID / Jarvis</button>
-<button onclick="say('$CHX is Digital Crown. $ZENX is Infrastructure Crown, not a stablecoin. No returns promised.')">Coins</button>
-<button onclick="speak()">Speak</button>
-<script>function say(t){out.textContent=t}function speak(){speechSynthesis.speak(new SpeechSynthesisUtterance(out.textContent))}</script>
-</body></html>
+<div class="bubble" id="out">Welcome to Utopia 777. Ask me about Rotel, Flagship 555, IMAID, Jarvis, Motor City, Jaddaf, Al Furjan, $CHX or $ZENX.</div>
+<input id="q" placeholder="Ask Saint X..."><button onclick="ask()">Ask</button><button onclick="speak()">Speak</button><br>
+<button onclick="say(A.flagship)">Flagship 555</button><button onclick="say(A.imaid)">IMAID / Jarvis</button><button onclick="say(A.coins)">Coins</button><button onclick="say(A.motor)">Motor City</button><button onclick="say(A.jaddaf)">Jaddaf Three</button><button onclick="say(A.furjan)">Al Furjan</button><button onclick="say(A.utopia)">Utopia 777</button><br>
+<a class="btn" href="https://flagship555.chozenx.live">Flagship 555</a><a class="btn" href="https://www.chozenx.live">Chozen X Live</a><a class="btn" href="https://chozenia.square.site/chozen-x-holdings">Holdings</a><a class="btn" href="https://t.me/ANNANUKI144DRAGONFAMILY">Telegram</a>
+<p>Concepts only. Hotels seller-asking, unverified, not owned. $ZENX is not a stablecoin. No returns promised.</p>
+<script>
+const A={flagship:"Flagship 555 is the Al Barsha Rotel flagship concept, 1000 plus keys, AED 1 billion asking. Seller asking, unverified, not owned yet.",imaid:"IMAID robots and Jarvis run the Rotel experience: concierge, wellness, security, events and resident services.",coins:"$CHX is Digital Crown. $ZENX is Infrastructure Crown, not a stablecoin. $KHAZZ coming soon. No returns promised.",motor:"Motor City Rotel: 146 keys by Dubai Autodrome racetrack, AED 170 million asking, projected 6 to 8 percent ROI. Real races, real crowds.",jaddaf:"Jaddaf Three: Odd Atelier 120 keys, Xpop VPOP Label House 73 keys, IMAID Jarvis Academy 72 keys. 265 total, AED 250 million asking.",furjan:"Al Furjan First Cashflow Rotel: 249 rooms, AED 140 million asking, seller stated net AED 9 to 13 million a year.",utopia:"Utopia 777 is the official Chozen X empire: Rotels, Jarvis, IMAID, Xpop, VPOP, films and Chozenia. Design Living. Elevated Humanity."};
+function say(t){out.textContent=t}
+function ask(){let s=q.value.toLowerCase();for(let k in A){if(s.includes(k)||(k=="coins"&&(s.includes("chx")||s.includes("zenx"))))return say(A[k])}say("I can answer about Flagship 555, IMAID, Jarvis, coins, Motor City, Jaddaf, Al Furjan and Utopia 777.")}
+function speak(){speechSynthesis.speak(new SpeechSynthesisUtterance(out.textContent))}
+</script></body></html>
